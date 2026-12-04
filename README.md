@@ -1,94 +1,86 @@
-OHDSI Network Study README Template
-=================
+**CAPTURING HTN: Recorded UACR Testing After Hypertension**
 
-An OHDSI study repository is expected to have a README.md file where the header conforms to a standard. A template README file is provided here:
+**Analytics use case:** Clinical characterization — proportion of eligible patients with a documented UACR result within 90 days of the qualifying index event.
 
-**[README file template](templateREADME.md)**
+**Study type:** Proposed retrospective observational cohort study; descriptive comparison before and after a preliminary calendar cutoff.
 
-Here is a good example of a filled out network study [Type2DMLegend](https://github.com/ohdsi-studies/LegendT2dm).
+**Tags:** Hypertension; urine albumin-to-creatinine ratio (UACR); kidney health; laboratory testing; cohort characterization; OMOP CDM; phenotype evaluation.
 
-Another required element of an OHDSI study repository is the _Study Protocol_ document. A [template protocol document](https://github.com/OHDSI-JHU/NetworkStudy_Template/blob/master/Documents/Protocol.Rmd) is included in the Documents folder of this repo.
+**Study lead:** 
 
-Here is the [LegendT2dm protocol document](https://github.com/ohdsi-studies/LegendT2dm/blob/master/Documents/Protocol/Protocol.Rmd) as an example.
+**Study team:** Group 6 — Leslie Trejo Mina, Deepika Bhandaru, Robert Nickl.
 
-**Tip:**
-In Github, md (markdown) files are automatically, but html are not.  Prepend the html url with this to view your changes.  [LegendT2M Protocol hmtl viewer](https://htmlpreview.github.io/?https://github.com/ohdsi-studies/LegendT2dm/blob/master/docs/Protocol.html)
+**Study lead OHDSI Forum tag:** 
 
-When initiating a repository, please copy this file, rename it to 'README.md', and fill in the fields as appropriate.
+**Study start date:** The preliminary plan is to review available historical data.
 
-The information in the repository README file will be used to automatically update the [list of OHDSI research studies](https://data.ohdsi.org/OhdsiStudies/), so it is important to fill in the template accurately, and keep it up-to-date.
+**Study end date:** Based on the participating data sources and follow-up availability.
 
-## Elements in the README template
+**Protocol:** In development.
 
-| Element | Description |
-| ------- | ----------- |
-| [Study title]      | A meaningful title of the research project.            
-| Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
-| Next Steps |  What needs to be done next and what is the time expected |
-| Research Question | A brief description of the research question being addressed. |
-| Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
-| Study type | The type of study. See [below](#study-types) for valid options. |
-| Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
-| Study lead | The name of the study lead.|
-| Study lead forums tag | The OHDSI forums tag of the study lead, which can be used to contact the lead. It is recommended to make this a hyperlink to lead's forums profile |
-| Study team | The team leading the study. |
-| Phenotype Development | Identify phenotype definitions |
-| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype validity. Identify the "noisy positive" (highly specific) and "noisy negative" (highly sensitive) cohorts used for phenotype evaluation. |
-| Cohort Definitions | A brief description of the exposure and outcome cohorts and delineation of the JSON definitions included in the _Phenotypes_ and _Cohorts_ folders |
-| Cohort Diagnostics | A hyperlink to the R Shiny app where the cohort diagnostics results can be viewed. |
-| Analysis Specifications | A brief description of the analysis design choices made by the study team. A detailed description of the study design should be included in the study protocol document. |
-| HADES Packages | List the HADES software packages required for network study execution. |
-| Study Sites | List the data partners involved in the network study and indicate the status of each site corresponding to: preparing for analysis, running analysis, results produced. |
-| Results explorer | A hyperlink to a web app (e.g. a Shiny app) where the results of the study can be explored. |
-| Study start date | When did work on the study commence? This date typically indicates when development of the protocol was initiated. Format: [Month] [Day], [Year] (e.g. May 1, 2019)|
-| Study end date | When was the study completed? This typically indicates when the analyses were completed and the results have been collected. Do not enter future (planned) dates here. Format: [Month] [Day], [Year] (e.g. May 1, 2019)| 
-| Protocol | A hyperlink to the protocol. The protocol is expected to be a document in the study repository itself. | 
-| Publications | Zero, one or more hyperlinks to papers produced as part of the study (comma-separated). | 
+**Phenotype development:** Adapted from the CAPTURING-HTN parent cohort.
 
+**Phenotype evaluation:** Preliminary ATLAS cohort generation and review are planned/in progress; validation and cross-site evaluation status to be confirmed.
 
-### Study Status
+**Study analysis package:** Not yet specified.
 
-Choose one of the following options:
+**Data partners:** Not yet specified.
 
-| Badge             | Description                          |
-| ----------------- | ------------------------------------ |
-| <img src="https://img.shields.io/badge/Study%20Status-Repo%20Created-lightgray.svg" alt="Study Status: Repo Created"> | The study repository has just been created. Work has not yet commenced. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Started-blue.svg" alt="Study Status: Started"> | A first commit was made (to something else than the README file). Work has commenced. |
-| <img src="https://img.shields.io/badge/Study%20Status-Design%20Finalized-brightgreen.svg" alt="Study Status: Design Finalized"> | The protocol and study code have been finalized. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Results%20Available-yellow.svg" alt="Study Status: Results Available"> | The study results are publicly available, for example in a paper or results explorer app. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Complete-orange.svg" alt="Study Status: Complete"> | The study is complete, no further dissemination planned. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Suspended-red.svg" alt="Study Status: Suspended"> | The study has been suspended, and may or may not be continued at a later point in time. | 
+**Publications:**
 
-Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and paste it in your README file, just below the study title.
+**Results explorer:** 
 
-### Study Progress
+**Description**
 
-| Study Attribute | Value |
-| ------- | ----------- |
-| IRB materials sufficient for review | No, Yes |
-| Cohort definition available | No, Yes |
-| Data partner recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new data partners | MM/DD/YYYY |
-| Protocol building team recrutiment status | Not Ready, Open, Closed |
-| Deadline for adding new protocol building team members | MM/DD/YYYY |
-| Manuscript preparation team recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new manuscript preparation team members | MM/DD/YYYY |
+CAPTURING HTN will examine how often adults with hypertension have a urine albumin-to-creatinine ratio (UACR) result recorded within 90 days of a qualifying index event, and whether the proportion differs before versus after a selected 2025 guideline cutoff. This descriptive analysis will adapt the parent CAPTURING-HTN cohort, review pregnancy and secondary-hypertension exclusions, and evaluate whether the available OMOP data support the intended definition of newly documented hypertension. The team will assess UACR measurement concepts, result availability, timing, observation periods, and variation in laboratory capture across data sources. A missing recorded UACR result will not be assumed to prove that testing did not occur. Results will describe observed patterns; a before-and-after difference alone will not establish that the guideline caused the difference.
 
+**Preliminary research question**
 
-### Analytics Use Cases
+Among adults with newly documented hypertension, what proportion have a qualifying UACR result recorded within 90 days of the index event, and how does that proportion differ before versus after the selected 2025 guideline cutoff?
 
-Choose one or more options from: 
+**Preliminary phenotype and cohort definitions**
 
-- `Characterization`
-- `Population-Level Estimation`, or
-- `Patient-Level Prediction` 
+The following are working definitions:
 
-See [the Data Analytics Use Cases chapter](https://ohdsi.github.io/TheBookOfOhdsi/DataAnalyticsUseCases.html) for more details.
+| Element	| Preliminary definition or decision| 
+| ---------| ----------------------------------| 
+| Population |	Adults aged 18 years or older with hypertension.| 
+| Parent cohort |	Existing CAPTURING-HTN parent definition.| 
+| Index event |	The qualifying outpatient-coded event, hypertension diagnosis, or another event starts follow-up; the event date is not automatically the diagnosis date.| 
+| Blood pressure |	Two elevated blood-pressure readings on separate visits.| 
+| Prior history |	The preliminary project option specifies at least 12 months of prior observation without recorded hypertension.| 
+| Exclusions |	Pregnancy and secondary hypertension.| 
+| Outcome |	At least one qualifying UACR result recorded within 90 days of index.| 
+| Observation |	The preliminary four cohorts require 90 days of post-index observation.| 
+| Cutoff |	October 30, 2025 was used preliminarily.| 
+| Follow-up and exit	|
 
-### Study types
+**Preliminary ATLAS cohorts**
+| Cohort ID |	Working label| 
+| ----------| --------------| 
+| 1544 |	Pre-cutoff — UACR result recorded| 
+| 1545 | Pre-cutoff — no UACR result recorded| 
+| 1546 | Post-cutoff — UACR result recorded| 
+| 1547 |	Post-cutoff — no UACR result recorded| 
 
-Can be either:
+**Preliminary UACR concepts for review**
+| OMOP | concept ID |	LOINC	Description | 
+| ------| ----------| ----------------------| 
+| 3034485 |	9318-7 | Albumin/Creatinine [Mass Ratio] in Urine | 
+| 3022826	| 30000-4 | Microalbumin/Creatinine [Ratio] in Urine | 
+| 3001802	| 14959-1	| Microalbumin/Creatinine [Mass Ratio] in Urine | 
+| 3020682	| 32294-1	| Albumin/Creatinine [Ratio] in Urine | 
 
-- `Methods Research` if the study explores a methodological question, for example an evaluation of various propensity score approaches. 
-- `Clinical Application` if the study aims to answer a clinically relevant question, for example 'Does drug A cause outcome B?'.
+**Preliminary evaluation plan**
 
+Document data availability, mapping, and UACR result/value/unit completeness at each participating source.
+Generate the eligible hypertension cohort and inspect inclusion-rule attrition and index-event breakdowns.
+Evaluate clinical plausibility, blood-pressure timing, and the distinction between newly documented and prevalent hypertension.
+Check that UACR-recorded and no-result groups use the same concept set and window and do not overlap for the same person and index event.
+Examine how the 90-day observation requirement affects inclusion, and how to handle incomplete follow-up and death.
+Compare results across periods and sites, accounting for possible differences in patient mix, laboratory capture, and coding practices.
+Document all decisions, versions, limitations, and any subsequent changes to the protocol.
+
+**Privacy and governance**
+
+Participating sites retain control of their data and follow their own approval and disclosure-review requirements. Share only results approved by the relevant data partner and follow site-specific small-cell and transmission rules.
